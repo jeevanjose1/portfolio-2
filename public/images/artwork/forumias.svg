@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2400" height="1000" viewBox="-600 0 2400 1000">
+  <defs>
+    <pattern id="dot" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="1.6" fill="#8e8e8e" opacity=".32"/></pattern>
+    <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path stroke="#4b4b4b" stroke-width="1.7" d="M0 0V6"/></pattern>
+    <linearGradient id="paper"><stop stop-color="#fefefe"/><stop offset=".7" stop-color="#fcfcfc"/><stop offset="1" stop-color="#c7c7c7"/></linearGradient>
+    <linearGradient id="ink" x2="1" y2="1"><stop stop-color="#454545"/><stop offset="1" stop-color="#171717"/></linearGradient>
+    <filter id="blur" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="19"/></filter>
+    <path id="bubble" d="M0 64Q0 0 64 0H308Q372 0 372 64V174Q372 238 308 238H144L62 308 67 238H64Q0 238 0 174Z"/>
+    <g id="leaf">
+      <path d="M600 728Q548 679 455 657L197 576V730L556 858Q601 877 600 852Z" fill="#343434" stroke="#343434" stroke-width="9"/>
+      <path d="M600 722Q547 673 455 651L218 566V721L538 831Q592 853 600 858Z" fill="#ebebeb" stroke="#484848" stroke-width="3"/>
+      <g fill="none" stroke="#919191" stroke-width="2">
+        <path d="M218 707 529 812Q568 824 600 853M218 697 529 802Q568 814 600 849M218 685 529 788Q568 801 600 843"/>
+      </g>
+      <path d="M600 842Q545 783 441 760L219 689 322 508Q506 536 600 620Z" fill="#d7d7d7" stroke="#484848" stroke-width="3"/>
+      <path d="M600 840Q544 770 452 746L229 673 339 479Q520 489 600 601Z" fill="#fafafa" stroke="#616161" stroke-width="3"/>
+      <path d="M600 838Q565 760 474 722L257 639 362 461Q525 469 600 572Z" fill="url(#paper)" stroke="#4c4c4c" stroke-width="3"/>
+      <g fill="none" stroke="#a0a0a0" stroke-width="3">
+        <path d="M321 615Q502 667 562 738M334 593Q501 635 566 711M348 571Q510 614 570 686M361 548Q504 586 574 658"/>
+      </g>
+    </g>
+    <path id="spark" d="M0-42Q2-2 39 0Q2 2 0 42Q-2 2-39 0Q-2-2 0-42Z"/>
+  </defs>
+  <rect x="-600" width="2400" height="1000" fill="#eeeeee"/><rect x="-600" width="2400" height="1000" fill="url(#dot)"/>
+  <g fill="none" stroke="#9b9b9b" stroke-width="2">
+    <ellipse cx="600" cy="499" rx="732" ry="249" transform="rotate(-14 600 499)" stroke-dasharray="8 10"/>
+    <circle cx="600" cy="498" r="412" opacity=".45"/><circle cx="600" cy="498" r="440" opacity=".3"/>
+  </g>
+  <ellipse cx="598" cy="797" rx="355" ry="63" fill="#454545" opacity=".2" filter="url(#blur)"/>
+  <use xlink:href="#leaf"/><use xlink:href="#leaf" transform="translate(1200) scale(-1 1)"/>
+  <path d="M756 771v99l29-38 29 15V751" fill="#898989" stroke="#4f4f4f" stroke-width="3"/>
+  <g transform="translate(894 183) skewY(9) scale(-1 1)">
+    <use xlink:href="#bubble" x="-14" y="14" fill="#ababab" stroke="#414141" stroke-width="4"/>
+    <use xlink:href="#bubble" x="-14" y="14" fill="url(#lines)"/>
+    <use xlink:href="#bubble" fill="#fcfcfc" stroke="#414141" stroke-width="4"/>
+    <path d="M63 71H303M63 117H303M63 163H201" stroke="#616161" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(294 315) skewY(-9) scale(1.03)">
+    <use xlink:href="#bubble" y="15" x="12" fill="#8a8a8a" stroke="#262626" stroke-width="4"/>
+    <use xlink:href="#bubble" y="15" x="12" fill="url(#lines)"/>
+    <use xlink:href="#bubble" fill="url(#ink)" stroke="#222" stroke-width="4"/>
+    <g fill="#fcfcfc"><circle cx="106" cy="119" r="21"/><circle cx="186" cy="119" r="21"/><circle cx="266" cy="119" r="21"/></g>
+  </g>
+  <g fill="#333333"><use xlink:href="#spark" x="308" y="191"/><use xlink:href="#spark" x="983" y="459"/><use xlink:href="#spark" transform="translate(224 320) scale(.48)"/></g>
+  <g fill="#959595"><circle cx="933" cy="160" r="10"/><circle cx="172" cy="487" r="11"/><circle cx="1013" cy="386" r="6"/></g>
+</svg>

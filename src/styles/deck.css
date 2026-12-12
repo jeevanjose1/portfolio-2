@@ -1,0 +1,111 @@
+.reference-project-media:has(.project-illustration) {
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+}
+.reference-screenshot.project-illustration {
+  flex: auto;
+  aspect-ratio: 1.4;
+  border: none;
+  border-radius: 12px;
+}
+.project-illustration + .reference-media-caption {
+  padding: 20px 2px 4px;
+}
+.project-illustration + .reference-media-caption > div {
+  margin-top: 6px;
+}
+.reference-work > .reference-section-heading {
+  position: relative;
+  padding-bottom: 48px;
+  padding-right: 230px;
+}
+.reference-work.reference-standalone > .reference-section-heading {
+  padding-top: clamp(36px, 5vw, 72px);
+}
+.reference-work > .reference-section-heading > .project-deck-navigation {
+  position: absolute;
+  right: 48px;
+  bottom: 48px;
+}
+.project-deck-navigation {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.project-deck-count {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  margin-right: 16px;
+  font-size: 13px;
+  color: var(--reference-muted);
+  font-variant-numeric: tabular-nums;
+}
+.project-deck-count strong {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+.project-deck-navigation button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e4e4e4;
+  border-radius: 50%;
+  background: #fff;
+  color: #555;
+  cursor: pointer;
+  transition:
+    background 200ms,
+    border-color 200ms,
+    opacity 200ms;
+}
+.project-deck-navigation button:hover:not(:disabled) {
+  background: #f3f3f3;
+  border-color: #bbb;
+}
+.project-deck-navigation button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.animated-project-deck {
+  overflow: clip;
+}
+.animated-project-deck .reference-project-heading {
+  padding-top: 64px;
+}
+.project-deck-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 48px 48px;
+}
+.project-deck-footer > p {
+  color: var(--reference-muted);
+  font-size: 13px;
+}
+@media (max-width: 767px) {
+  .reference-work > .reference-section-heading {
+    padding-right: 24px;
+    padding-bottom: 32px;
+  }
+  .reference-work > .reference-section-heading > .project-deck-navigation {
+    position: static;
+    margin-top: 24px;
+  }
+  .animated-project-deck .reference-project-heading {
+    padding-top: 40px;
+  }
+  .project-deck-footer {
+    padding: 0 24px 32px;
+    flex-wrap: wrap;
+  }
+  .project-deck-footer > p {
+    font-size: 12px;
+  }
+}

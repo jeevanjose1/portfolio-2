@@ -1,0 +1,110 @@
+.contact-section {
+  border-top: 1px solid var(--line);
+  background: var(--elevated);
+}
+
+.contact-shell {
+  padding-block: clamp(3rem, 6vw, 5.25rem);
+}
+
+.contact-shell h2 {
+  margin-bottom: 1.5rem;
+  font: 500 var(--type-section)/var(--leading-section) var(--font-display);
+  letter-spacing: var(--tracking);
+}
+
+.contact-columns {
+  align-items: start;
+}
+
+.contact-description,
+.contact-actions {
+  grid-column: 1 / -1;
+}
+
+.contact-description {
+  max-width: 22rem;
+  color: var(--secondary);
+  font-size: var(--type-body);
+}
+
+.contact-email {
+  display: inline-flex;
+  min-height: 44px;
+  max-width: 100%;
+  align-items: center;
+  gap: 0.65rem;
+  border-bottom: 1px solid var(--portrait-ink);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: var(--type-intro);
+  font-weight: 580;
+  letter-spacing: -0.045em;
+  overflow-wrap: anywhere;
+  transition: border-color 200ms var(--ease-out);
+}
+
+.contact-email svg {
+  flex: none;
+  transition: transform 200ms var(--ease-out);
+}
+
+.contact-email:hover {
+  border-color: var(--accent);
+}
+.contact-email:hover svg {
+  transform: translate(3px, -3px);
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 0.25rem 1.15rem;
+  margin-top: 0.75rem;
+  font-size: var(--type-nav);
+}
+
+.copy-email {
+  position: relative;
+}
+
+.copy-email-button {
+  display: inline-flex;
+  min-width: 6.2rem;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+  color: var(--secondary);
+  text-align: start;
+  transition: color 200ms var(--ease-out);
+}
+
+.copy-email-button:hover,
+.copy-email-button svg {
+  color: var(--accent);
+}
+
+.copy-error {
+  max-width: 13rem;
+  color: var(--secondary);
+  font-size: 0.85rem;
+}
+
+@media (min-width: 48rem) {
+  .contact-description {
+    grid-column: 1 / 4;
+  }
+  .contact-actions {
+    grid-column: 5 / -1;
+  }
+}
+@media (min-width: 64rem) {
+  .contact-description {
+    grid-column: 1 / 6;
+  }
+  .contact-actions {
+    grid-column: 7 / -1;
+  }
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2400" height="1000" viewBox="-600 0 2400 1000">
+  <defs>
+    <filter id="blur" x="-60%" y="-100%" width="220%" height="300%"><feGaussianBlur stdDeviation="22"/></filter>
+    <pattern id="grid" width="82" height="82" patternUnits="userSpaceOnUse"><path d="M82 0H0V82" stroke="#909090" stroke-width="2" fill="none" opacity=".24"/></pattern>
+    <pattern id="streets" width="174" height="142" patternUnits="userSpaceOnUse" patternTransform="translate(15 60) rotate(-25)"><rect width="174" height="142" fill="#fdfdfd"/><g fill="#e0e0e0"><rect x="4" y="4" width="70" height="78" rx="5"/><rect x="82" y="4" width="88" height="34" rx="5"/><rect x="82" y="46" width="88" height="36" rx="5"/><rect x="4" y="90" width="110" height="48" rx="5"/><rect x="122" y="90" width="48" height="48" rx="5"/></g></pattern>
+    <path id="sheet" d="M170 699 271 263 500 346 751 245 1009 326 937 785 697 706 431 826Z"/>
+    <clipPath id="map"><use xlink:href="#sheet"/></clipPath>
+    <linearGradient id="pin" x2=".85" y2="1"><stop stop-color="#4b4b4b"/><stop offset="1" stop-color="#191919"/></linearGradient>
+    <g id="plus" fill="none" stroke="#858585" stroke-width="2"><path d="M0-10V10M-10 0H10"/></g>
+  </defs>
+  <rect x="-600" width="2400" height="1000" fill="#ebebeb"/><rect x="-600" width="2400" height="1000" fill="url(#grid)"/>
+  <g fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="7 10">
+    <path d="M-475 363Q-64 360 65 478T445 553M813 601Q1087 669 1153 518T1663 355"/>
+    <circle cx="789" cy="425" r="342"/><circle cx="789" cy="425" r="306"/>
+  </g>
+  <use xlink:href="#plus" x="164" y="164"/><use xlink:href="#plus" x="1066" y="820"/><use xlink:href="#plus" x="1066" y="246"/>
+  <use xlink:href="#sheet" y="43" fill="#444444" opacity=".29" filter="url(#blur)"/>
+  <use xlink:href="#sheet" y="12" fill="#adadad" stroke="#727272" stroke-width="3" stroke-linejoin="round"/>
+  <use xlink:href="#sheet" fill="url(#streets)"/>
+  <g clip-path="url(#map)">
+    <path d="M179 319 361 397 342 482 167 459ZM865 595 1025 516 1018 729 929 748Z" fill="#b2b2b2"/>
+    <path d="M67 778Q318 740 511 690T708 522Q790 343 1092 439" fill="none" stroke="#aeaeae" stroke-width="63"/>
+    <g fill="none" stroke="#fefefe" stroke-width="19"><path d="M182 413 751 746M339 202 674 902M177 576 982 240M765 813 893 162M326 872 559 306M120 766 1115 313"/></g>
+    <path d="M500 346 431 826 697 706 751 245Z" fill="#414141" opacity=".14"/>
+    <path d="M500 346 431 826M751 245 697 706" stroke="white" stroke-width="5" opacity=".76"/>
+    <path d="M330 612 421 569Q440 560 450 577L498 663Q506 681 526 672L679 603Q698 595 687 576L639 493Q630 476 649 468L787 408" fill="none" stroke="#fff" stroke-width="27"/>
+    <path d="M330 612 421 569Q440 560 450 577L498 663Q506 681 526 672L679 603Q698 595 687 576L639 493Q630 476 649 468L787 408" fill="none" stroke="#2f2f2f" stroke-width="15" stroke-linecap="round"/>
+  </g>
+  <use xlink:href="#sheet" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="330" cy="612" r="29" fill="#fff" stroke="#2c2c2c" stroke-width="10"/><circle cx="330" cy="612" r="11" fill="#2c2c2c"/>
+  <ellipse cx="789" cy="417" rx="64" ry="19" fill="#424242" opacity=".4" filter="url(#blur)"/>
+  <ellipse cx="789" cy="417" rx="34" ry="12" fill="#333333"/>
+  <path d="M789 395C769 368 679 274 679 207A110 110 0 0 1 899 207C899 274 809 368 789 395Z" fill="url(#pin)" stroke="#212121" stroke-width="4"/>
+  <circle cx="789" cy="207" r="44" fill="#f1f1f1" stroke="#181818" stroke-width="7"/>
+  <g transform="translate(585 647) rotate(-25)">
+    <rect x="-60" y="-25" width="125" height="60" rx="21" fill="#323232" opacity=".38"/>
+    <rect x="-65" y="-33" width="130" height="62" rx="21" fill="#fbfbfb" stroke="#272727" stroke-width="4"/>
+    <path d="M-43-19Q-20-30 27-24Q43-20 43-2Q43 16 27 20Q-20 26-43 15Z" fill="#2e2e2e"/>
+    <rect x="-26" y="-20" width="46" height="36" rx="6" fill="#e4e4e4"/><path d="M-12-2H7" stroke="#303030" stroke-width="8"/>
+  </g>
+</svg>

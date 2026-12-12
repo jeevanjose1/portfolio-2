@@ -1,0 +1,428 @@
+.profile-section {
+  padding-block: clamp(3rem, 6vw, 5.25rem);
+}
+
+.profile-kicker {
+  margin: 0;
+}
+
+.profile-kicker > span {
+  color: var(--accent);
+}
+
+.profile-heading {
+  max-width: 16ch;
+  margin: 0;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: var(--type-section);
+  font-weight: 500;
+  letter-spacing: var(--tracking);
+  line-height: var(--leading-section);
+  text-wrap: balance;
+}
+
+.profile-intro,
+.experience-section,
+.capabilities-section {
+  border-block-start: 1px solid var(--line);
+}
+
+.profile-intro-grid,
+.bio-story-grid,
+.experience-section,
+.capabilities-section {
+  display: grid;
+  grid-template-columns: minmax(0, 0.56fr) minmax(0, 1fr);
+  gap: 1.5rem clamp(2rem, 6.5vw, 7rem);
+  align-items: start;
+}
+
+.about-intro-heading .profile-heading,
+.bio-story .profile-heading {
+  margin-block-start: 0.7rem;
+}
+
+.about-intro-heading .profile-link {
+  margin-block-start: 0.65rem;
+}
+
+.profile-lede {
+  max-width: 50ch;
+  margin: 0;
+  color: var(--text);
+  font-size: var(--type-intro);
+  font-weight: 450;
+  line-height: var(--leading-body);
+  text-wrap: pretty;
+}
+
+.about-focus {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem clamp(1rem, 3vw, 2.5rem);
+  margin: 1.35rem 0 0;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.about-focus dt,
+.capabilities-entry dt {
+  color: var(--text);
+  font-weight: 550;
+}
+
+.about-focus dd {
+  margin: 0.35rem 0 0;
+  color: var(--secondary);
+  text-wrap: pretty;
+}
+
+.profile-copy {
+  max-width: 37rem;
+  color: var(--secondary);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+}
+
+.profile-copy p {
+  margin: 0 0 1.25em;
+}
+
+.profile-link {
+  font-size: var(--type-nav);
+}
+
+.education-section > .profile-kicker {
+  padding-block-start: 0.5em;
+}
+
+.experience-list,
+.education-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-entry,
+.capabilities-entry {
+  border-block-start: 1px solid var(--line);
+}
+
+.experience-entry:last-child,
+.capabilities-entry:last-child {
+  border-block-end: 1px solid var(--line);
+}
+
+.experience-summary {
+  display: grid;
+  min-height: 4.75rem;
+  grid-template-columns: minmax(0, 1fr) max-content auto;
+  gap: 0.3rem clamp(0.65rem, 1.8vw, 1.35rem);
+  align-items: center;
+  padding-block: 0.85rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.experience-summary::-webkit-details-marker {
+  display: none;
+}
+
+.experience-identity {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.experience-identity strong {
+  color: var(--text);
+  font-size: var(--type-intro);
+  font-weight: 550;
+  line-height: 1.25;
+}
+
+.experience-identity > span,
+.experience-date,
+.experience-chevron {
+  color: var(--muted);
+  font-size: var(--type-small);
+}
+
+.experience-date {
+  font-variant-numeric: tabular-nums;
+}
+
+.experience-summary:is(:hover, :focus-visible) .experience-chevron {
+  color: var(--text);
+}
+
+.experience-chevron {
+  transition: transform 200ms var(--ease-out);
+}
+
+.experience-details[open] .experience-chevron {
+  transform: rotate(180deg);
+}
+
+.experience-responsibilities {
+  max-width: 64ch;
+  margin: 0 0 1rem;
+  padding-inline-start: 1.15rem;
+  color: var(--secondary);
+  line-height: var(--leading-body);
+  list-style: disc;
+}
+
+.experience-responsibilities li + li {
+  margin-block-start: 0.3rem;
+}
+
+.experience-responsibilities li::marker {
+  color: var(--muted);
+  font-size: 0.8em;
+}
+
+.capabilities-list {
+  margin: 0;
+}
+
+.capabilities-entry {
+  display: grid;
+  grid-template-columns: minmax(8rem, 0.65fr) minmax(0, 1.45fr);
+  gap: 0.3rem clamp(1rem, 3vw, 2.35rem);
+  align-items: baseline;
+  padding-block: 0.75rem;
+}
+
+.capabilities-entry dd {
+  min-width: 0;
+  margin: 0;
+  color: var(--secondary);
+}
+
+.capabilities-entry ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.18rem 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.capabilities-entry li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+}
+
+.capabilities-entry li + li::before {
+  width: 0.2rem;
+  height: 0.2rem;
+  flex-shrink: 0;
+  align-self: center;
+  border-radius: 50%;
+  background: var(--portrait-line);
+  content: "";
+}
+
+.personal-section {
+  border-block: 1px solid var(--line);
+  background: var(--elevated);
+}
+
+.personal-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.5fr);
+  gap: clamp(2rem, 5vw, 6rem);
+  align-items: start;
+  margin-block-start: clamp(2rem, 4vw, 3.75rem);
+}
+
+.personal-intro .profile-heading {
+  max-width: 10ch;
+  font-size: var(--type-section);
+}
+
+.personal-intro > p {
+  max-width: 30ch;
+  margin: 1.35rem 0 0;
+  color: var(--secondary);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+}
+
+.personal-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1.21fr) minmax(0, 0.95fr);
+  gap: clamp(0.75rem, 2vw, 1.75rem);
+}
+
+.personal-figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.personal-figure:nth-child(even) {
+  margin-block-start: clamp(1rem, 4.5vw, 4rem);
+}
+
+.personal-image {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 5 / 4;
+  border: 1px solid var(--line);
+  background: var(--elevated);
+}
+
+.personal-figure:nth-child(even) .personal-image {
+  aspect-ratio: 4 / 5;
+  background: var(--media);
+}
+
+.personal-image img {
+  object-fit: cover;
+}
+
+.photo-note {
+  min-height: 8rem;
+  display: flex;
+  align-items: center;
+  border-block: 1px solid var(--line);
+}
+
+.personal-fallback {
+  display: grid;
+  gap: 0.35rem;
+  padding-block: 1rem;
+}
+
+.personal-fallback-title {
+  color: var(--text);
+  font-size: var(--type-intro);
+  font-weight: 500;
+}
+
+.personal-figure figcaption {
+  margin-block-start: 0.65rem;
+  color: var(--secondary);
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+
+.education-section {
+  display: grid;
+  grid-template-columns: minmax(10rem, 0.9fr) minmax(0, 2fr);
+  gap: clamp(1.25rem, 5vw, 5rem);
+}
+
+.education-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 1rem;
+  padding-block: clamp(1rem, 2vw, 1.35rem);
+  border-block-start: 1px solid var(--line);
+}
+
+.education-entry:last-child {
+  border-block-end: 1px solid var(--line);
+}
+
+.education-entry h3 {
+  margin: 0;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: var(--type-intro);
+  font-weight: 550;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.education-entry p {
+  margin: 0.35rem 0 0;
+  color: var(--secondary);
+}
+
+.education-entry .education-year {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  margin: 0.1rem 0 0;
+  text-align: end;
+}
+
+.bio-contents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(1rem, 3vw, 2.5rem);
+  padding-block: 0.3rem;
+  border-block-end: 1px solid var(--line);
+}
+
+.bio-contents a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--secondary);
+  font-size: var(--type-nav);
+}
+
+.bio-contents a:is(:hover, :focus-visible) {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.bio-story {
+  padding-block: clamp(3rem, 6vw, 5.25rem);
+}
+
+.bio-contact {
+  margin-block-end: clamp(3.5rem, 7vw, 7rem);
+}
+
+@media (max-width: 900px) {
+  .personal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .personal-intro .profile-heading {
+    max-width: none;
+  }
+
+  .personal-intro > p {
+    max-width: 42ch;
+  }
+
+  .personal-gallery {
+    max-width: 43rem;
+  }
+}
+
+@media (max-width: 47rem) {
+  .profile-intro-grid,
+  .experience-section,
+  .capabilities-section,
+  .education-section,
+  .bio-story-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 34rem) {
+  .about-focus,
+  .capabilities-entry {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .experience-summary {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .experience-date {
+    grid-row: 2;
+  }
+
+  .experience-chevron {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}

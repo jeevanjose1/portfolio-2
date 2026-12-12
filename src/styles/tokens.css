@@ -1,0 +1,48 @@
+:root {
+  color-scheme: light;
+  --background: #fff;
+  --surface: #fff;
+  --elevated: #f7f7f6;
+  --media: #f3f3f2;
+  --text: #141414;
+  --secondary: #4b4b4a;
+  --muted: #626261;
+  --line: #e5e5e3;
+  --accent: #171717;
+  --interaction: #24457a;
+  --accent-foreground: #fff;
+  --portrait-line: #a3a39f;
+  --portrait-ink: #646463;
+
+  --font-body: var(--type-tiktok), system-ui, sans-serif;
+  --font-display: var(--font-body);
+  --font-mono: var(--type-ibm), monospace;
+  --type-page: clamp(2rem, calc(1.3rem + 1.57vw), 2.75rem);
+  --type-section: 1.5rem;
+  --type-project: var(--type-section);
+  --leading-section: 2rem;
+  --type-intro: 1.125rem;
+  --type-body: 1rem;
+  --type-small: 0.875rem;
+  --type-nav: 0.9375rem;
+  --leading-body: 1.5;
+  --tracking: -0.04em;
+
+  --gutter: clamp(1.25rem, 5.5vw, 6rem);
+  --content-width: 72rem;
+  --column-gap: clamp(1rem, 2vw, 2rem);
+  --ease-out: cubic-bezier(0.2, 0.65, 0.25, 1);
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --type-section: 2rem;
+    --leading-section: 2.625rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --type-page: clamp(2.25rem, calc(1.02rem + 1.92vw), 3.25rem);
+  }
+}

@@ -1,0 +1,270 @@
+.experiments {
+  padding-block: clamp(3rem, 6vw, 5.5rem);
+}
+
+.experiments-heading {
+  padding-bottom: clamp(1.25rem, 3vw, 2rem);
+}
+
+.experiments-heading h2,
+.experiment-description h3 {
+  font: 500 var(--type-section) / var(--leading-section) var(--font-display);
+  letter-spacing: var(--tracking);
+}
+
+.experiments-heading p,
+.experiment-description p {
+  margin-top: 0.45rem;
+  color: var(--secondary);
+  text-wrap: pretty;
+}
+
+.experiment {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.5rem, 6vw, 6rem);
+  padding-block: clamp(1.75rem, 4vw, 3rem);
+  border-top: 1px solid var(--line);
+}
+
+.experiment-description h3 {
+  font-size: var(--type-intro);
+  line-height: 1.45;
+}
+
+.experiment-description p {
+  max-width: 39ch;
+}
+
+.experiment-stage {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: var(--elevated);
+}
+
+.experiment-stage-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
+}
+
+.experiment-label,
+.queue-form label {
+  font-size: var(--type-small);
+  font-weight: 550;
+  color: var(--secondary);
+}
+
+.experiment-label,
+.experiment-button,
+.queue-message-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.experiment-period {
+  display: flex;
+  min-width: 0;
+  gap: 0.25rem;
+}
+
+.experiment-period span,
+.experiment-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 0.7rem;
+  font-size: var(--type-small);
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.experiment-period span {
+  min-width: 44px;
+  border-bottom: 2px solid transparent;
+}
+
+.experiment-period input:checked + span {
+  border-color: var(--interaction, var(--accent));
+  color: var(--interaction, var(--accent));
+}
+
+.experiment-period input:focus-visible + span {
+  outline: 2px solid var(--interaction, var(--accent));
+  outline-offset: 2px;
+}
+
+.operations-reading {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  margin-top: 0.75rem;
+  color: var(--secondary);
+  font-size: var(--type-small);
+}
+
+.operations-reading strong {
+  color: var(--text);
+  font-size: var(--type-section);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.operations-bars {
+  display: flex;
+  gap: clamp(0.1rem, 1vw, 0.55rem);
+  margin-top: 0.9rem;
+}
+
+.operations-bars li {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.operations-bars button {
+  display: grid;
+  width: 100%;
+  justify-items: center;
+  align-content: stretch;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.operations-track {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  height: clamp(5rem, 12vw, 8rem);
+  border-bottom: 1px solid var(--portrait-line);
+  background-image: linear-gradient(
+    to bottom,
+    var(--line) 1px,
+    transparent 1px
+  );
+  background-size: 100% 33.333%;
+}
+
+.operations-bar {
+  width: 65%;
+  max-width: 2.8rem;
+  background: color-mix(
+    in srgb,
+    var(--interaction, var(--accent)) 32%,
+    var(--elevated)
+  );
+}
+
+.operations-bars button[aria-pressed="true"] .operations-bar,
+.operations-bars button:hover .operations-bar {
+  background: var(--interaction, var(--accent));
+}
+
+.operations-tick,
+.queue-status,
+.queue-message-status {
+  color: var(--muted);
+  font-size: var(--type-small);
+}
+
+.operations-tick {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.035em;
+}
+
+.offline-queue .experiment-stage-header {
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.experiment-button {
+  border: 1px solid var(--portrait-line);
+  background: var(--background);
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.experiment-button:hover:not(:disabled) {
+  border-color: var(--interaction, var(--accent));
+  color: var(--interaction, var(--accent));
+}
+
+.experiment-button:disabled {
+  color: var(--muted);
+  cursor: default;
+}
+
+.queue-form {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.queue-input {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.45rem;
+}
+
+.queue-input input {
+  width: 100%;
+  min-height: 44px;
+  padding-inline: 0.7rem;
+  border: 1px solid var(--portrait-line);
+  background: var(--background);
+}
+
+.queue-input input::placeholder {
+  color: var(--muted);
+}
+
+.queue-status {
+  margin-top: 0.8rem;
+}
+
+.queue-list {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.queue-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.queue-message-status {
+  color: var(--interaction, var(--accent));
+}
+
+@media (max-width: 45rem) {
+  .experiment {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 25rem) {
+  .operations-tick {
+    font-size: 0.75rem;
+  }
+
+  .experiment-stage-header {
+    gap: 0.4rem;
+  }
+
+  .queue-input input,
+  .experiment-button {
+    padding-inline: 0.5rem;
+  }
+}
