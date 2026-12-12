@@ -3,7 +3,6 @@ import { siteConfig } from "@/config/site.config";
 import { experience } from "@/features/experience/data/experience";
 import { projects } from "@/features/projects/data/projects";
 import {
-  FloatingContact,
   HeroIntroduction,
   RoleTitle,
   SectionRail,
@@ -65,7 +64,6 @@ export function ReferenceHome() {
       </section>
       <ReferenceProjects projects={projects} />
       <ReferenceAbout />
-      <FloatingContact />
     </div>
   );
 }

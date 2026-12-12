@@ -95,10 +95,4 @@ export function SectionRail() {
   );
 }
 
-export function FloatingContact() {
-  return (
-    <a href="#contact" className="floating-contact" aria-label="Contact Jeevan">
-      <MessageCircle size={19} />
-    </a>
-  );
-}
+

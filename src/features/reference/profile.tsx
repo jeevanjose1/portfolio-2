@@ -68,14 +68,14 @@ const technologies = [
     title: "AI integrations",
     description:
       "Conversational interfaces, retrieval pipelines and agent workflows.",
-    tools: ["LangChain", "LangGraph", "OpenAI", "RAG", "Tool calling"],
+    tools: ["LangChain", "LangGraph", 'Agents', "RAG",],
   },
   {
     number: "04",
     title: "Development & delivery",
     description:
       "Version control, containerisation and automated build and deployment pipelines.",
-    tools: ["Git", "GitLab CI/CD", "Docker"],
+    tools: ["Git", "CI/CD", "Docker"],
   },
 ];
 const questions = [
